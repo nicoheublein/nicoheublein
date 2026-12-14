@@ -1,15 +1,20 @@
-[![Nico Heublein · IT-Systemelektronik (IHK) – zum Projektportfolio](werkbuch.png)](https://nicoheublein.github.io/)
+<a href="https://nicoheublein.github.io/">
+  <picture>
+    <source media="(prefers-reduced-motion: no-preference)" srcset="werkbuch.gif">
+    <img alt="Nico Heublein · IT-Systemelektronik (IHK) – mein Mini-PC und meine Projekte" src="werkbuch.png" width="100%">
+  </picture>
+</a>
 
-Ich mache eine Umschulung zum **IT-Systemelektroniker** und suche ab **14. Juni 2027** einen Betrieb, in dem ich alle drei Praxisblöcke absolvieren kann.
+Der Mini-PC oben ist mein Homeserver. Auf ihm läuft Debian. Hier probiere ich aus, wie ich Dienste in Docker betreibe und von unterwegs darauf zugreife.
 
-**[Portfolio ↗](https://nicoheublein.github.io/)** · [Praxiszeiten](https://nicoheublein.github.io/#praxis) · [Lernfelder](https://nicoheublein.github.io/#lernfelder)
+Ich mache eine Umschulung zum **IT-Systemelektroniker**. Ab **14. Juni 2027** suche ich einen Betrieb für alle drei Praxisblöcke.
 
-## Projekte aus Unterricht und Freizeit
+**[Portfolio mit Bildern ↗](https://nicoheublein.github.io/)** · [Praxiszeiten](https://nicoheublein.github.io/#praxis) · [Lernfelder](https://nicoheublein.github.io/#lernfelder)
 
-### Datenrettung und Serverbetrieb
+## Datenrettung und Serverbetrieb
 
 **[USB-Datenrettung unter Proxmox](https://nicoheublein.github.io/#p-datenrettung)**\
-Für eine beschädigte 2-TB-Festplatte habe ich eine Linux-Umgebung eingerichtet. Nach einer Unterbrechung kann ich die sektorweise Sicherung auf verschlüsseltem Speicher fortsetzen. Die Rettung ist noch nicht abgeschlossen.
+Für eine beschädigte 2-TB-Festplatte habe ich eine Linux-VM eingerichtet. Ich sichere die Daten Sektor für Sektor auf verschlüsseltem Speicher. Nach einer Unterbrechung kann ich an derselben Stelle weitermachen. Die Rettung läuft noch.
 
 `Proxmox VE` `SystemRescue` `GNU ddrescue` `LUKS2` `Bash`
 
@@ -23,16 +28,16 @@ Im USV-Team habe ich daran mitgearbeitet, die Stromversorgung abzusichern und da
 
 `CyberPower-USV` `PowerPanel Business` `Linux` `SSH` `Shell`
 
-### Netzwerkdienste und Webanwendungen
+## Netzwerkdienste und Webanwendungen
 
 - **[Multitool](https://nicoheublein.github.io/#p-multitool)** – Dashboard für IT-Nachrichten, Wetter, Schultermine, Bewerber-Lounge und Dokumentationsarchiv. [Dokumentation (PDF)](https://nicoheublein.github.io/maki-multitool-dokumentation.pdf)\
   `Debian` `Proxmox` `Docker Compose` `Flask` `Caddy`
 - **[Tafelstream](https://nicoheublein.github.io/#p-tafelstream)** – Konzept für die Übertragung digitaler Tafelinhalte per USB-Capture ins lokale Netzwerk. Die Wiedergabe erfolgt im Browser.\
   `Ubuntu Server` `FFmpeg` `MediaMTX` `WebRTC` `Docker Compose`
 
-### Mein Heimnetz
+## Mein Heimnetz
 
-- **[Debian-Homeserver](https://nicoheublein.github.io/#p-homeserver)** – Auf dem Mini-PC im Titelbild betreibe ich Docker-Dienste und erprobe den Fernzugriff.
+- **[Debian-Homeserver](https://nicoheublein.github.io/#p-homeserver)** – Der Mini-PC aus dem Titelbild, mit und ohne Gehäusedeckel. Dazu meine Versuche mit Docker und Fernzugriff.
 - **[Smart-Home-Leitstand R4](https://nicoheublein.github.io/#p-leitstand)** – Home Assistant unter Docker auf einem Mini-PC mit Debian. Der Leitstand zeigt Heizung, Raumklima und Stromverbrauch. Dabei nutze ich Bluetooth und Tailscale. [Technische Gesamtdokumentation (PDF)](https://nicoheublein.github.io/leitstand-dokumentation.pdf)
 
 ## Weitere private Projekte
